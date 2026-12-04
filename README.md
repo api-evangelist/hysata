@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Hysata manufactures high‑efficiency electrolysers for green hydrogen production, targeting a 95% system efficiency to dramatically lower the levelised cost of hydrogen. Based in Port Kembla, Australia, the company delivers turn‑key, modular solutions that simplify balance‑of‑plant and enable mass‑manufacturing at gigawatt scale. Backed by global investors and strategic partners, Hysata aims to accelerate the world’s shift away from fossil fuels by providing reliable, low‑cost green hydrogen for hard‑to‑abate sectors such as steel, chemicals, heavy transport and high‑grade heat.
+Hysata is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
 
-**Areas:** Energy · Green Hydrogen · Electrolysers · Manufacturing · Australia
+**Areas:** Electrolysers · Green Hydrogen · Manufacturing · Energy · Decarbonisation
 
 ## Hysata on APIs.io
 
@@ -92,25 +92,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 7.0** — minimal · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 6.2** — minimal · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 37.5 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 17.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
